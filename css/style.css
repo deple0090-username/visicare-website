@@ -246,7 +246,7 @@ header{position:sticky; top:0; z-index:50}
 
 .doc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;max-width:var(--wrap);margin:64px auto 0}
 .doc-card{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center;padding:26px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 10px 28px rgba(50,100,170,.08);transition:transform .45s var(--ease),box-shadow .45s}
-.doc-card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(50,100,170,.2)}
+.doc-card:hover{box-shadow:0 20px 44px rgba(50,100,170,.2)}
 .doc-card .ring{width:150px}
 .doc-card:hover .ring{transform:none;box-shadow:0 0 0 6px rgba(61,127,201,.14)}
 .doc-info h3{font-size:20px;font-weight:700;letter-spacing:.02em;line-height:1.3}
