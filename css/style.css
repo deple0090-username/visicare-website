@@ -1,10 +1,5 @@
-/* VisiCare - style.css
-   Quy ước đặt tên class (tiền tố = trang/khu vực):
-   dv = Dịch vụ · ct = Chi tiết dịch vụ · tb = Trang thiết bị · tc = Tra cứu hồ sơ · hs = Hồ sơ khám mắt
-   dk = Đăng ký khám (hộp thoại) · field = ô nhập · float-btns = nút nổi · footer-links = liên kết chân trang */
 
-
-/* ---------- Font (tự host, không cần internet) ---------- */
+/* ---------- Font (tự host) ---------- */
 @font-face{font-family:"Be Vietnam Pro";font-weight:400;font-display:swap;src:url("../fonts/be-vietnam-pro-vietnamese-300-normal.woff2") format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
 @font-face{font-family:"Be Vietnam Pro";font-weight:400;font-display:swap;src:url("../fonts/be-vietnam-pro-latin-300-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Be Vietnam Pro";font-weight:400;font-display:swap;src:url("../fonts/be-vietnam-pro-vietnamese-400-normal.woff2") format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
@@ -209,7 +204,7 @@ header{position:sticky; top:0; z-index:50}
 .equip-card.box{border:1px solid var(--line);background:#fff;padding:16px}
 .equip-card img{width:100%;height:100%;object-fit:contain;transition:transform .7s var(--ease)}
 .equip-card.photo img{object-fit:cover}
-.equip-card:hover{transform:translateY(-8px);box-shadow:0 18px 38px rgba(50,100,170,.22)}
+.equip-card:hover{box-shadow:0 18px 38px rgba(50,100,170,.22)}
 .equip-card:hover img{transform:scale(1.07)}
 .equip-home .more{margin-top:30px}
 
