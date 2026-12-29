@@ -769,10 +769,3 @@ body.has-top .float-btns{bottom:84px}
   .js .reveal.left.in,.js .reveal.right.in{transform:none}
 }
 
-/* ========== 18. Người dùng tắt hiệu ứng chuyển động ========== */
-
-@media (prefers-reduced-motion:reduce){
-  .fab-call{animation:none}
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .js .reveal,.js .reveal.zoom,.js .reveal.left,.js .reveal.right,.js .load{opacity:1;transform:none}
-}
